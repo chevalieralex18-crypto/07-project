@@ -1,0 +1,207 @@
+body {
+    font-family: 'Montserrat Alternates', sans-serif;
+    font-weight: 200;
+    margin: 0;
+    font-size: 16px;
+}
+/* header stuff here */
+header {
+    
+    padding: 1rem 2vw;
+}
+header h1 {
+    margin: 0;
+    color: #005ebc;
+    font-size: 2.5rem;
+    font-weight: 500;
+}
+header p {
+    margin: 0;
+    color: #f2b705;
+    font-size: 1.22rem;
+    letter-spacing: 2px;
+}
+
+/* small screen navigation */
+@media only screen and (max-width: 800px) {
+    nav ul {
+        margin: 0;
+        padding: 0;
+    }
+    
+    nav a {
+        display: block;
+        text-align: center;
+        padding: .8rem;
+        color: #005ebc;
+        text-decoration: none;
+        border-bottom: solid 1px #Eeeeee;
+        font-weight: 700;
+        text-transform: uppercase;
+    }
+    nav .active a {
+        background-color: #005ebc;
+        color: #fff;
+        background-image: linear-gradient(to bottom, #005ebc, #1446b1);
+    }
+
+} /* end small screens */
+
+/* large screen navigation */
+@media only screen and (min-width: 801px) {
+    nav {
+    border-top: solid 1px #E0E6E6;
+    
+}
+nav ul {
+    margin: 0;
+    padding: 0 2vw;
+    list-style-type: none;
+    display: flex;
+}
+nav a {
+    display: block;
+    padding: 1.2rem 1rem .3rem 1rem;
+    font-size: 1rem;
+    text-decoration: none;
+    color: #005ebc;
+    font-weight: 600;
+    text-transform: uppercase;
+    text-align: center;
+    border-bottom: solid 2px #fff;
+}
+
+nav .active a {
+    border-bottom: solid 2px #005ebc;
+}
+nav a:hover {
+    color: #000;
+}    
+} /* end large screens */
+
+/* navigation stuff here */
+nav {
+    background-color: #f2b705;
+}
+nav ul {
+    margin: 0;
+    padding: 0 2vw;
+    list-style-type: none;
+    display: flex;
+}
+nav a {
+    display: block;
+    padding: .95rem 1rem .83rem 1rem;
+    font-size: .8rem;
+    text-decoration: none;
+    color: #005ebc;
+    font-weight: 600;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+nav .active a {
+    background-color: #005ebc;
+    color: #f2b705;
+}
+nav a:hover {
+    color: white;
+}
+
+
+/* main stuff here */
+main {
+    padding: 1rem 2vw;
+}
+
+main h1 {
+    color: #005ebc;
+    font-size: 2.5rem;
+    margin: .5rem 0 .8rem 0;
+}
+main h2 {
+    color: #005ebc;
+    margin-bottom: .2rem;
+}
+main p {
+    color: #2f3133;
+    margin: 0 0 .8rem 0;
+    line-height: 150%
+}
+main a {
+    color: #005ebc;
+}
+
+.wrapimage {
+    width: 50%;
+    margin: 0;
+    float: right;
+    margin-left: 2vw;
+}
+.wrapimage img {
+    width: 100%;
+    height: auto;
+}
+.wrapimage figcaption {
+    text-align: center;
+    font-size: .8rem;
+}
+
+.myForm fieldset{
+    border: 1px solid #005ebc;
+    border-radius: 3px;
+    margin-bottom: 1rem;
+}
+.myForm legend {
+    color: #005ebc;
+    font-size: .8rem;
+}
+.myForm label {
+   margin: .5rem;  
+}
+
+.myForm Label, .myForm input, .myForm select, .myForm [type=text], .myForm [type=tel],
+ .myForm textarea {
+    display: block;
+}
+
+.myForm [type=text], .myForm [type=tel], .myForm select, .myForm textarea {
+    border: 1px solid #888;
+    padding: .3rem;
+    width: 250px;
+    border-radius: .3rem;
+    font-family: 'Montserrat Alternates', sans-serif;
+    font-weight: 200;
+}
+
+.myForm textarea{
+    height: 6rem;   
+}
+
+.myForm :required {
+    background-color: rgba(156,51,53,.1);
+}
+
+.myForm [type=submit] {
+    background-color: #005ebc;
+    color: #ffffff;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 10px;
+    color: white;
+    margin: 1rem 0 0 1vw;
+}
+
+
+/* footer stuff here */
+footer {
+    border-top: solid #ccc 2px;
+    text-align: center;
+    color: #024873;
+    font-size: .7rem;
+    padding: 1rem 0;
+    clear: both;
+}
+footer a {
+    color: #024873;
+}

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="description"
+        content="UFC Is a group that loves mixed martial arts." />
+    <meta name="author" content="Alexander Chevalier" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>UFC</title>
+
+   <!--paste your font lines here-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oxygen:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="delivery.css">
+    <link rel="icon" type="x-icon" href="favicon.ico">
+</head>
+
+<body>
+    <!-- start the page header -->
+    <header>
+        <img src="UFC-images/Ultimate-Fighting-Championship-UFC-Logo.png" alt="UFC Logo" width="86" height="60"/>
+        <span>Ultimate Fighting Championship</span>
+    </header>
+
+    <!-- start the page navigation -->
+    <nav>
+        <ul>
+            <li><a href="index.html">Info about the UFC</a></li>
+            <li><a href="Locations.html">Fight Card and Location</a></li>
+            <li class="active"><a href="Merchandise.html">Merchandise</a></li>
+        </ul>
+    </nav>
+
+    <!-- start the page main -->
+    <main>
+        <h1>Order Your Merchandise</h1>
+        <form method="get" class="myForm" action="thanks.html">
+
+            <fieldset>
+            <Legend>Customer Information</Legend>
+            <label>First Name*<input type="text" name="fname" required>
+            </label>
+            <label>Last Name*<input type="text" name="lname" required>
+            </label>
+            <label>Cell Number*<input type="tel" name="phone" required 
+            placeholder="987-555-1234"></label>
+            </fieldset>
+
+            <fieldset>
+            <Legend>Delivery Method</Legend>
+                <Label><input type="radio" name="method" 
+                value="Shirt">Shirt 35$</Label>
+                 <Label><input type="radio" name="method" 
+                value="Hat">Hat 25$</Label>               
+                <Label><input type="radio" name="method" 
+                value="Hoodie">Hoodie 65$</Label>
+                <Label><input type="radio" name="method" 
+                value="Pants">Pants 55$</Label>
+            </fieldset>
+
+            <fieldset>
+            <Legend>Delivery Options</Legend>
+                <label><input type="checkbox" name="porch" value="chosen"></input>
+                Front Porch</label>
+                <label><input type="checkbox" name="deck" value="chosen"></input>
+                 Back Deck</label>
+                <label><input type="checkbox" name="driveway" value="chosen"></input>
+                Driveway</label>
+                <label><input type="checkbox" name="garage" value="chosen"></input>
+                Inside the Garage</label>
+
+                <Label>Prefered Delivery Time
+                <select name="time">
+                <option value="none">Please Select</option> 
+                <option value="morning">Between 7:00am and 11:00am</option>
+                <option value="noon">Between 11:00am and 2:00pm</option>
+                <option value="afternoon">Between 2:00pm and 5:00pm</option>
+                <option value="evening">Between 5:00pm and 8:00pm</option>
+                </select>
+                </Label>
+            </fieldset>
+
+            <label>Additional Comments
+            <textarea name="comments" rows="4" cols="50" placeholder="Please enter any additional comments here."></textarea>
+            </label>
+
+
+            <input type="submit" value="Submit Order">
+        </form>
+          
+        
+    </main>
+    <!-- start the page footer -->
+    <footer>
+        <p>&copy; 2026 UFC &bull; Alexander Chevalier &bull; Web Essentials</p>
+    </footer>
+</body>
+
+</html>
